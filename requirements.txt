@@ -1,0 +1,25 @@
+# --- core ---
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+streamlit>=1.32
+
+# --- retrieval ---
+sentence-transformers>=2.6
+faiss-cpu>=1.7
+rank-bm25>=0.2.2
+numpy>=1.26
+pypdf>=4.0  # optional, for PDF ingest
+
+# --- LLM clients ---
+groq>=0.9        # optional; only needed if MEDGUIDE_LLM_PROVIDER=groq
+requests>=2.31   # for Ollama backend
+
+# --- safety / PHI ---
+# Presidio is heavy; install if you want best-quality PHI detection.
+# Otherwise the regex fallback handles common PHI.
+# presidio-analyzer>=2.2
+# presidio-anonymizer>=2.2
+
+# --- testing ---
+pytest>=8.0

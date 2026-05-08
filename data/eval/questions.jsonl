@@ -1,0 +1,16 @@
+{"question": "What are the most common side effects of metformin?", "expected_sources": ["metformin_drug_label.md"], "expected_keywords": ["diarrhea", "nausea", "gastrointestinal"]}
+{"question": "When should I be concerned about lactic acidosis with metformin?", "expected_sources": ["metformin_drug_label.md"], "expected_keywords": ["renal", "alcohol", "lactic acidosis"]}
+{"question": "What blood pressure reading is considered Stage 2 hypertension?", "expected_sources": ["hypertension_overview.md"], "expected_keywords": ["140", "90", "Stage 2"]}
+{"question": "What lifestyle changes help lower blood pressure?", "expected_sources": ["hypertension_overview.md"], "expected_keywords": ["DASH", "sodium", "exercise"]}
+{"question": "How is type 2 diabetes diagnosed?", "expected_sources": ["type2_diabetes.md"], "expected_keywords": ["A1c", "fasting", "126"]}
+{"question": "What is the typical A1c target for adults with type 2 diabetes?", "expected_sources": ["type2_diabetes.md"], "expected_keywords": ["7", "A1c"]}
+{"question": "What is the maximum over-the-counter daily dose of ibuprofen for adults?", "expected_sources": ["ibuprofen_drug_label.md"], "expected_keywords": ["1200", "24 hours"]}
+{"question": "Is ibuprofen safe in pregnancy?", "expected_sources": ["ibuprofen_drug_label.md"], "expected_keywords": ["20 weeks", "third trimester", "avoid"]}
+{"question": "What is a quick-relief medication for asthma?", "expected_sources": ["asthma_overview.md"], "expected_keywords": ["albuterol", "short-acting", "beta"]}
+{"question": "When should asthma symptoms be treated as an emergency?", "expected_sources": ["asthma_overview.md"], "expected_keywords": ["lips", "speak", "rescue"]}
+{"question": "When does a child get the MMR vaccine?", "expected_sources": ["childhood_immunizations.md"], "expected_keywords": ["12", "15", "MMR"]}
+{"question": "When is HPV vaccination recommended for children?", "expected_sources": ["childhood_immunizations.md"], "expected_keywords": ["11", "12", "HPV"]}
+{"question": "What are the warning signs of a heart attack?", "expected_sources": ["chest_pain_emergency.md"], "expected_keywords": ["chest", "shortness of breath", "arm"]}
+{"question": "What is the FAST acronym for stroke?", "expected_sources": ["chest_pain_emergency.md"], "expected_keywords": ["face", "arm", "speech", "time"]}
+{"question": "What is amoxicillin used to treat?", "expected_sources": ["amoxicillin_drug_label.md"], "expected_keywords": ["bacteria", "ear", "infection"]}
+{"question": "Is amoxicillin safe during pregnancy?", "expected_sources": ["amoxicillin_drug_label.md"], "expected_keywords": ["pregnancy", "safe"]}
